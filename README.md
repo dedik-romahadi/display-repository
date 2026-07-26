@@ -2,7 +2,7 @@
 
 Arsip publikasi ilmiah dan sertifikat Hak Kekayaan Intelektual (HKI), disusun per tahun terbit.
 
-**52 publikasi** · **6 sertifikat HKI**
+**52 publikasi** · **6 sertifikat HKI** · **4 sertifikat lainnya**
 
 ## Daftar Isi
 
@@ -17,6 +17,7 @@ Arsip publikasi ilmiah dan sertifikat Hak Kekayaan Intelektual (HKI), disusun pe
   - [2019](#2019) (4)
   - [2018](#2018) (1)
 - [Sertifikat HKI](#sertifikat-hki)
+- [Sertifikat Lainnya](#sertifikat-lainnya)
 
 ## Publikasi
 
@@ -169,3 +170,22 @@ Arsip publikasi ilmiah dan sertifikat Hak Kekayaan Intelektual (HKI), disusun pe
    No. EC00202272889 · 7 Oktober 2022 · Jurnal
 2. **[Pembuatan Sistem Pintar Diagnosis Emisi Mobil Toyota Menggunakan Jaringan Bayesian](https://dedik-romahadi.github.io/display-repository/hki-paten/2022/EC00202271778-pembuatan-sistem-pintar-diagnosis-emisi-mobil-toyota-menggunakan-jaringan-bayesian.pdf)**  
    No. EC00202271778 · 4 Oktober 2022 · Karya Ilmiah
+
+## Sertifikat Lainnya
+
+### Reviewer Jurnal
+
+1. **[Certificate of Reviewing — IJIMEAM, Article ID 38838](https://dedik-romahadi.github.io/display-repository/sertifikat/journal-reviewer/ijimeam-38838-certificate-of-reviewing.pdf)**  
+   International Journal of Innovation in Mechanical Engineering and Advanced Materials · 10 Juli 2026
+2. **[Certificate of Reviewing — IJIMEAM, Article ID 38645](https://dedik-romahadi.github.io/display-repository/sertifikat/journal-reviewer/ijimeam-38645-certificate-of-reviewing.pdf)**  
+   International Journal of Innovation in Mechanical Engineering and Advanced Materials · 5 Juni 2026
+
+### Kompetensi
+
+1. **[Sertifikat Kompetensi CAD](https://dedik-romahadi.github.io/display-repository/sertifikat/kompetensi/2021/cad-dedik-romahadi.pdf)**  
+   2021
+
+### Kemampuan Bahasa
+
+1. **[TOEFL](https://dedik-romahadi.github.io/display-repository/sertifikat/english/toefl-oktober-2027.pdf)**  
+   Oktober 2027
