@@ -169,10 +169,3 @@ Arsip publikasi ilmiah dan sertifikat Hak Kekayaan Intelektual (HKI), disusun pe
    No. EC00202272889 · 7 Oktober 2022 · Jurnal
 2. **[Pembuatan Sistem Pintar Diagnosis Emisi Mobil Toyota Menggunakan Jaringan Bayesian](https://dedik-romahadi.github.io/display-repository/hki-paten/2022/EC00202271778-pembuatan-sistem-pintar-diagnosis-emisi-mobil-toyota-menggunakan-jaringan-bayesian.pdf)**  
    No. EC00202271778 · 4 Oktober 2022 · Karya Ilmiah
-
-## Catatan
-
-- **Folder tahun mengikuti tahun rekam publikasi**, yang untuk sebagian artikel berbeda dari tanggal edisi di sampul. Contoh: *Resonance analysis of fan blade design* ada di folder `2023` walau terbit di SINERGI edisi Februari 2024.
-- *Sistem Keamanan Sepeda Motor Berbasis Internet of Things* (2021) tidak memiliki DOI terdaftar, sehingga tidak tercantum jurnal dan tautan DOI-nya.
-- Satu publikasi belum ada di repositori ini: *Pelatihan Penyelesaian Soal Integral Menggunakan MATLAB Simulink* (Jurnal Abdimas ADPI Sains dan Teknologi, 2020) — situs jurnalnya sudah tidak dapat diakses.
-- Daftar ini disusun dengan mencocokkan berkas di repositori terhadap karya ber-DOI yang terindeks [OpenAlex](https://openalex.org). Karya tanpa DOI (tesis, bab buku, presentasi) tidak terjangkau metode tersebut.
