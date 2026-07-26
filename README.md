@@ -155,20 +155,20 @@ Arsip publikasi ilmiah dan sertifikat Hak Kekayaan Intelektual (HKI), disusun pe
 
 ### 2023
 
-1. **[Bayesian Networks Approach On Intelligent System Design For The Diagnosis Of Heat Exchanger](https://dedik-romahadi.github.io/display-repository/hki-paten/2023/EC00202320182-bayesian-networks-approach-on-intelligent-system-design-for-the-diagnosis-of-heat-exchanger.pdf)**  
+1. **[Bayesian Networks Approach On Intelligent System Design For The Diagnosis Of Heat Exchanger](https://dedik-romahadi.github.io/display-repository/sertifikat/hki-paten/2023/EC00202320182-bayesian-networks-approach-on-intelligent-system-design-for-the-diagnosis-of-heat-exchanger.pdf)**  
    No. EC00202320182 · 10 Maret 2023 · Jurnal
-2. **[CONDENSOR DESIGN ANALYSIS WITH KAYS AND LONDON SURFACE DIMENSIONS](https://dedik-romahadi.github.io/display-repository/hki-paten/2023/EC00202320181-condensor-design-analysis-with-kays-and-london-surface-dimensions.pdf)**  
+2. **[CONDENSOR DESIGN ANALYSIS WITH KAYS AND LONDON SURFACE DIMENSIONS](https://dedik-romahadi.github.io/display-repository/sertifikat/hki-paten/2023/EC00202320181-condensor-design-analysis-with-kays-and-london-surface-dimensions.pdf)**  
    No. EC00202320181 · 10 Maret 2023 · Jurnal
-3. **[DETECTING CLASSIFIER-COAL MILL DAMAGE USING A SIGNAL VIBRATION ANALYSIS](https://dedik-romahadi.github.io/display-repository/hki-paten/2023/EC00202320183-detecting-classifier-coal-mill-damage-using-a-signal-vibration-analysis.pdf)**  
+3. **[DETECTING CLASSIFIER-COAL MILL DAMAGE USING A SIGNAL VIBRATION ANALYSIS](https://dedik-romahadi.github.io/display-repository/sertifikat/hki-paten/2023/EC00202320183-detecting-classifier-coal-mill-damage-using-a-signal-vibration-analysis.pdf)**  
    No. EC00202320183 · 10 Maret 2023 · Jurnal
-4. **[Designing Expert System For Centrifugal Using Vibration Signal And Bayesian Networks](https://dedik-romahadi.github.io/display-repository/hki-paten/2023/EC00202320184-designing-expert-system-for-centrifugal-using-vibration-signal-and-bayesian-networks.pdf)**  
+4. **[Designing Expert System For Centrifugal Using Vibration Signal And Bayesian Networks](https://dedik-romahadi.github.io/display-repository/sertifikat/hki-paten/2023/EC00202320184-designing-expert-system-for-centrifugal-using-vibration-signal-and-bayesian-networks.pdf)**  
    No. EC00202320184 · 10 Maret 2023 · Jurnal
 
 ### 2022
 
-1. **[Intelligent System For Gearbox Fault Detection & Diagnosis Based On Vibration Analysis Using Bayesian Networks](https://dedik-romahadi.github.io/display-repository/hki-paten/2022/EC00202272889-intelligent-system-for-gearbox-fault-detection-and-diagnosis-based-on-vibration-analysis-using-bayesian-networks.pdf)**  
+1. **[Intelligent System For Gearbox Fault Detection & Diagnosis Based On Vibration Analysis Using Bayesian Networks](https://dedik-romahadi.github.io/display-repository/sertifikat/hki-paten/2022/EC00202272889-intelligent-system-for-gearbox-fault-detection-and-diagnosis-based-on-vibration-analysis-using-bayesian-networks.pdf)**  
    No. EC00202272889 · 7 Oktober 2022 · Jurnal
-2. **[Pembuatan Sistem Pintar Diagnosis Emisi Mobil Toyota Menggunakan Jaringan Bayesian](https://dedik-romahadi.github.io/display-repository/hki-paten/2022/EC00202271778-pembuatan-sistem-pintar-diagnosis-emisi-mobil-toyota-menggunakan-jaringan-bayesian.pdf)**  
+2. **[Pembuatan Sistem Pintar Diagnosis Emisi Mobil Toyota Menggunakan Jaringan Bayesian](https://dedik-romahadi.github.io/display-repository/sertifikat/hki-paten/2022/EC00202271778-pembuatan-sistem-pintar-diagnosis-emisi-mobil-toyota-menggunakan-jaringan-bayesian.pdf)**  
    No. EC00202271778 · 4 Oktober 2022 · Karya Ilmiah
 
 ## Sertifikat Lainnya
