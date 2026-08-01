@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repository BKD — Dedik Romahadi</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { max-width: 1180px; margin: 0 auto; padding: 2rem 1rem 4rem; line-height: 1.5; }
+    h1 { margin-bottom: .25rem; }
+    .muted { color: #6b7280; }
+    .controls { display: grid; grid-template-columns: 2fr repeat(2, 1fr); gap: .75rem; margin: 1.5rem 0; }
+    input, select { font: inherit; padding: .65rem; border: 1px solid #9ca3af; border-radius: .45rem; background: Canvas; color: CanvasText; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { padding: .65rem; border-bottom: 1px solid #d1d5db; text-align: left; vertical-align: top; }
+    th { position: sticky; top: 0; background: Canvas; }
+    a { color: #2563eb; }
+    .count { font-weight: 650; margin-bottom: .75rem; }
+    .error { color: #b91c1c; }
+    @media (max-width: 760px) { .controls { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Repositori utama</a></p>
+  <h1>Repository BKD</h1>
+  <p class="muted">Dedik Romahadi · NIDN 0306029106</p>
+  <p>Arsip dokumen Beban Kerja Dosen yang dikelompokkan berdasarkan bidang dan periode akademik. <a href="manifest.json">Lihat manifest JSON</a> atau <a href="https://kinerja.mercubuana.ac.id/local/sdm/repo-bkd.php?nidn=0306029106">halaman sumber</a>.</p>
+
+  <div class="controls">
+    <input id="query" type="search" placeholder="Cari nama, jenis, atau keterangan…" aria-label="Cari dokumen">
+    <select id="bidang" aria-label="Filter bidang"><option value="">Semua bidang</option></select>
+    <select id="semester" aria-label="Filter semester"><option value="">Semua semester</option></select>
+  </div>
+
+  <div id="count" class="count">Memuat dokumen…</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>No.</th><th>Bidang</th><th>Semester</th><th>Jenis</th><th>Dokumen</th><th>Ukuran</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <script>
+    const query = document.querySelector('#query');
+    const bidang = document.querySelector('#bidang');
+    const semester = document.querySelector('#semester');
+    const rows = document.querySelector('#rows');
+    const count = document.querySelector('#count');
+    let documents = [];
+
+    const addOption = (select, value) => {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = value;
+      select.append(option);
+    };
+
+    const formatBytes = value => `${(value / 1024 / 1024).toFixed(2)} MB`;
+
+    function render() {
+      const needle = query.value.trim().toLocaleLowerCase('id');
+      const filtered = documents.filter(doc => {
+        const searchable = [doc.originalName, doc.documentText, doc.jenis, doc.keterangan].join(' ').toLocaleLowerCase('id');
+        return (!needle || searchable.includes(needle)) && (!bidang.value || doc.bidang === bidang.value) && (!semester.value || doc.semester === semester.value);
+      });
+
+      rows.replaceChildren();
+      filtered.forEach((doc, index) => {
+        const tr = document.createElement('tr');
+        const values = [index + 1, doc.bidang, doc.semester, doc.jenis];
+        values.forEach(value => {
+          const td = document.createElement('td');
+          td.textContent = value;
+          tr.append(td);
+        });
+        const fileCell = document.createElement('td');
+        const link = document.createElement('a');
+        link.href = doc.localPath.replace(/^bkd\//, '');
+        link.textContent = doc.originalName;
+        fileCell.append(link);
+        tr.append(fileCell);
+        const sizeCell = document.createElement('td');
+        sizeCell.textContent = formatBytes(doc.sizeBytes);
+        tr.append(sizeCell);
+        rows.append(tr);
+      });
+      count.textContent = `${filtered.length} dari ${documents.length} dokumen`;
+    }
+
+    fetch('manifest.json')
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then(manifest => {
+        documents = manifest.documents;
+        [...new Set(documents.map(doc => doc.bidang))].sort().forEach(value => addOption(bidang, value));
+        [...new Set(documents.map(doc => doc.semester))].sort((a, b) => b.localeCompare(a, 'id')).forEach(value => addOption(semester, value));
+        render();
+      })
+      .catch(error => {
+        count.className = 'count error';
+        count.textContent = `Manifest gagal dimuat: ${error.message}`;
+      });
+
+    [query, bidang, semester].forEach(control => control.addEventListener('input', render));
+  </script>
+</body>
+</html>
