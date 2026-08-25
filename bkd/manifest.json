@@ -2418,7 +2418,7 @@
                           "id":  "1236342",
                           "sourceUrl":  "https://kinerja.mercubuana.ac.id/local/sdm/download.php?id=1236342",
                           "originalName":  "062027_DEDIKROMAHADI_122026.pdf",
-                          "localPath":  "bkd/bidang-d-penunjang/2025-2026/genap/keanggotaan-profesi/1236342-062027-dedikromahadi-122026.pdf",
+                          "localPath":  "bkd/penunjang/anggota-profesi/2026/062027_DEDIKROMAHADI_122026.pdf",
                           "sizeBytes":  772731,
                           "sha256":  "40a0cb0e4271e2b200651f6da9013d41aa2556c87e84e01147ad7aa4cd3eca39"
                       },
@@ -2433,7 +2433,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "",
                           "originalName":  "ST Pengajaran TM Dedik Romahadi Genap 25_26.pdf",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/surat-tugas-mengajar/st-pengajaran-tm-dedik-romahadi-genap-25-26.pdf",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/ST Pengajaran TM Dedik Romahadi Genap 25_26.pdf",
                           "sizeBytes":  266718,
                           "sha256":  "6ce85a3e8899c575730d55ca27244321ce1ea7bf7d90db49bbcb77215c9d03fe"
                       },
@@ -2448,7 +2448,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/absensi/detail/349216",
                           "originalName":  "Presensi Kehadiran Getaran Mekanik.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/presensi-kehadiran/presensi-kehadiran-getaran-mekanik.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/getaran-mekanik/presensi.png",
                           "sizeBytes":  84681,
                           "sha256":  "5d51815a5f5d35234730e61d93b9299f3eb39af343e22a7bf495d1876fb38cce"
                       },
@@ -2463,7 +2463,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/jurnal/lst/349216",
                           "originalName":  "Berita Acara Getaran Mekanik.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/berita-acara-perkuliahan/berita-acara-getaran-mekanik.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/getaran-mekanik/berita-acara.png",
                           "sizeBytes":  101816,
                           "sha256":  "a6503f8f74d201f08993a3a16612d1328e27abec283ea62b526cecfbef85b064"
                       },
@@ -2478,7 +2478,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/setnilaiobe/cetaknilaiall/349216",
                           "originalName":  "Daftar Nilai Akhir Getaran Mekanik.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/nilai-akhir-dpna/daftar-nilai-akhir-getaran-mekanik.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/getaran-mekanik/nilai-akhir.png",
                           "sizeBytes":  65420,
                           "sha256":  "369b27545ae4f2c0cf06d8f72d93f1d21155c8acc11b8e1bbe207cc82ed5c7b6"
                       },
@@ -2493,7 +2493,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/absensi/detail/347514",
                           "originalName":  "Presensi Kehadiran Optimalisasi dan Otomasi.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/presensi-kehadiran/presensi-kehadiran-optimalisasi-dan-otomasi.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/optimalisasi-dan-automasi/presensi.png",
                           "sizeBytes":  134516,
                           "sha256":  "fb05f477c716c22394fa29afc09fe56e2c7174d848a4a159cedc50edf12aea3a"
                       },
@@ -2508,7 +2508,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/jurnal/lst/347514",
                           "originalName":  "Berita Acara Optimalisasi dan Otomasi.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/berita-acara-perkuliahan/berita-acara-optimalisasi-dan-otomasi.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/optimalisasi-dan-automasi/berita-acara.png",
                           "sizeBytes":  112256,
                           "sha256":  "7177baca0a9f017d4ba3810a2683e96dfae2e736eb6b9e3135c6891c918255c1"
                       },
@@ -2523,7 +2523,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/setnilaiobe/cetaknilaiall/347514",
                           "originalName":  "Daftar Nilai Akhir Optimalisasi dan Otomasi.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/nilai-akhir-dpna/daftar-nilai-akhir-optimalisasi-dan-otomasi.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/optimalisasi-dan-automasi/nilai-akhir.png",
                           "sizeBytes":  88791,
                           "sha256":  "e6f64fb4fbcd9d984ee0c7e8e995df3edcb18c5f8a6794a3b40db5d203b58f52"
                       },
@@ -2538,7 +2538,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/absensi/detail/348504",
                           "originalName":  "Presensi Kehadiran Matematika 4.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/presensi-kehadiran/presensi-kehadiran-matematika-4.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/matematika-4/presensi.png",
                           "sizeBytes":  55841,
                           "sha256":  "a35ddb61b00f566726395502d2aacdb8330baf700c1560311a60df8a45e37ec5"
                       },
@@ -2553,7 +2553,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/jurnal/lst/348504",
                           "originalName":  "Berita Acara Matematika 4.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/berita-acara-perkuliahan/berita-acara-matematika-4.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/matematika-4/berita-acara.png",
                           "sizeBytes":  149973,
                           "sha256":  "9dd62bfb5391e5411df4d843a0be8e845af8a45bfe563ddeabd003dfc364a5f7"
                       },
@@ -2568,7 +2568,7 @@
                           "semester":  "Genap 2025/2026",
                           "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/setnilaiobe/cetaknilaiall/348504",
                           "originalName":  "Daftar Nilai Akhir Matematika 4.png",
-                          "localPath":  "bkd/bidang-a-pendidikan/2025-2026/genap/nilai-akhir-dpna/daftar-nilai-akhir-matematika-4.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/matematika-4/nilai-akhir.png",
                           "sizeBytes":  50988,
                           "sha256":  "607427d238d5318e5403f9e0a4bba2ba22d1af22fe4975fde417b4f442e8058d"
                       }
