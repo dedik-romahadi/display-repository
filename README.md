@@ -2,7 +2,7 @@
 
 Arsip publikasi ilmiah, sertifikat, dan dokumen Beban Kerja Dosen (BKD), disusun sesuai konteks dan periode akademik.
 
-**52 publikasi** · **10 sertifikat** · **151 dokumen BKD**
+**52 publikasi** · **10 sertifikat** · **161 dokumen BKD**
 
 ## Daftar Isi
 
@@ -21,13 +21,13 @@ Arsip publikasi ilmiah, sertifikat, dan dokumen Beban Kerja Dosen (BKD), disusun
   - [Reviewer Jurnal](#reviewer-jurnal) (2)
   - [Kompetensi](#kompetensi) (1)
   - [Kemampuan Bahasa](#kemampuan-bahasa) (1)
-- [Repository BKD](#repository-bkd) (151)
+- [Repository BKD](#repository-bkd) (161)
 
 ## Repository BKD
 
-Dokumen BKD dikelompokkan menurut bidang, tahun akademik, semester, dan jenis kegiatan. Buka **[katalog BKD](https://dedik-romahadi.github.io/display-repository/bkd/)** untuk mencari dan mengakses seluruh 151 lampiran.
+Dokumen BKD dikelompokkan menurut bidang, tahun akademik, semester, dan jenis kegiatan. Buka **[katalog BKD](https://dedik-romahadi.github.io/display-repository/bkd/)** untuk mencari dan mengakses seluruh 161 lampiran.
 
-- Bidang A — Pendidikan: 128 dokumen
+- Bidang A — Pendidikan: 138 dokumen
 - Bidang B — Penelitian: 16 dokumen
 - Bidang C — Pengabdian kepada Masyarakat: 1 dokumen
 - Bidang D — Penunjang: 6 dokumen
