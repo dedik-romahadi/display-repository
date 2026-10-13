@@ -3,7 +3,7 @@
     "nidn":  "0306029106",
     "owner":  "Dedik Romahadi",
     "importedAt":  "2026-08-01",
-    "totalDocuments":  161,
+    "totalDocuments":  164,
     "documents":  [
                       {
                           "bidang":  "Bidang A",
@@ -2434,8 +2434,8 @@
                           "sourceUrl":  "",
                           "originalName":  "ST Pengajaran TM Dedik Romahadi Genap 25_26.pdf",
                           "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/ST Pengajaran TM Dedik Romahadi Genap 25_26.pdf",
-                          "sizeBytes":  266718,
-                          "sha256":  "6ce85a3e8899c575730d55ca27244321ce1ea7bf7d90db49bbcb77215c9d03fe"
+                          "sizeBytes":  268134,
+                          "sha256":  "115d7bb0b8edb295b2eb3d9660e20cca4ce370e9fd68bfe6a7d03d765e5f7047"
                       },
                       {
                           "bidang":  "Bidang A",
@@ -2571,6 +2571,51 @@
                           "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/matematika-4/nilai-akhir.png",
                           "sizeBytes":  50988,
                           "sha256":  "607427d238d5318e5403f9e0a4bba2ba22d1af22fe4975fde417b4f442e8058d"
+                      },
+                      {
+                          "bidang":  "Bidang A",
+                          "documentText":  "Presensi Kehadiran Sistem Kendali Cerdas.png",
+                          "href":  "https://sia.mercubuana.ac.id/akad.php/absensi/detail/350131",
+                          "index":  162,
+                          "jenis":  "2. Presensi Kehadiran",
+                          "keterangan":  "Sistem Kendali Cerdas - Kelas 2A5132SF, Genap 2025/2026",
+                          "linkText":  "Presensi Kehadiran Sistem Kendali Cerdas.png",
+                          "semester":  "Genap 2025/2026",
+                          "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/absensi/detail/350131",
+                          "originalName":  "Presensi Kehadiran Sistem Kendali Cerdas.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/sistem-kendali-cerdas/presensi.png",
+                          "sizeBytes":  64420,
+                          "sha256":  "5af172c8f882c06e6abed7b2e9ed8e4e36e8c3552aa063e1bfb8e96999fa2719"
+                      },
+                      {
+                          "bidang":  "Bidang A",
+                          "documentText":  "Berita Acara Sistem Kendali Cerdas.png",
+                          "href":  "https://sia.mercubuana.ac.id/akad.php/jurnal/lst/350131",
+                          "index":  163,
+                          "jenis":  "3. Berita Acara (kesesuaian mengajar di UMB)",
+                          "keterangan":  "Sistem Kendali Cerdas - Kelas 2A5132SF, Genap 2025/2026",
+                          "linkText":  "Berita Acara Sistem Kendali Cerdas.png",
+                          "semester":  "Genap 2025/2026",
+                          "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/jurnal/lst/350131",
+                          "originalName":  "Berita Acara Sistem Kendali Cerdas.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/sistem-kendali-cerdas/berita-acara.png",
+                          "sizeBytes":  110594,
+                          "sha256":  "7085155012d2e0184d0d0f19bfdbb75d85fc6f15fc8158295cb08906822f1ef4"
+                      },
+                      {
+                          "bidang":  "Bidang A",
+                          "documentText":  "Daftar Nilai Akhir Sistem Kendali Cerdas.png",
+                          "href":  "https://sia.mercubuana.ac.id/akad.php/setnilaiobe/cetaknilaiall/350131",
+                          "index":  164,
+                          "jenis":  "4. Daftar Nilai Akhir / DPNA",
+                          "keterangan":  "Sistem Kendali Cerdas - Kelas 2A5132SF, Genap 2025/2026",
+                          "linkText":  "Daftar Nilai Akhir Sistem Kendali Cerdas.png",
+                          "semester":  "Genap 2025/2026",
+                          "sourceUrl":  "https://sia.mercubuana.ac.id/akad.php/setnilaiobe/cetaknilaiall/350131",
+                          "originalName":  "Daftar Nilai Akhir Sistem Kendali Cerdas.png",
+                          "localPath":  "bkd/pendidikan/pengajaran/2025-2026-genap/sistem-kendali-cerdas/nilai-akhir.png",
+                          "sizeBytes":  56125,
+                          "sha256":  "1f4df98172aefa21a82c37ebf72f9a8f2823ceb5567c67c4d3a09ee6c1b58015"
                       }
                   ]
 }

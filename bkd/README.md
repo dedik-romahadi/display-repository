@@ -1,6 +1,6 @@
 # Repository BKD
 
-Arsip ini berisi 161 dokumen dari [Repository BKD Universitas Mercu Buana](https://kinerja.mercubuana.ac.id/local/sdm/repo-bkd.php?nidn=0306029106) untuk NIDN 0306029106.
+Arsip ini berisi 164 dokumen dari [Repository BKD Universitas Mercu Buana](https://kinerja.mercubuana.ac.id/local/sdm/repo-bkd.php?nidn=0306029106) untuk NIDN 0306029106.
 
 Dokumen disusun dengan pola berikut:
 
@@ -20,10 +20,10 @@ bkd/penunjang/anggota-profesi/<tahun>/<nama-berkas-asli>
 
 Ringkasan:
 
-- Bidang A — Pendidikan: 138 dokumen
+- Bidang A — Pendidikan: 141 dokumen
 - Bidang B — Penelitian: 16 dokumen
 - Bidang C — Pengabdian kepada Masyarakat: 1 dokumen
 - Bidang D — Penunjang: 6 dokumen
-- Format: 151 PDF, 9 PNG, dan 1 JPG
+- Format: 151 PDF, 12 PNG, dan 1 JPG
 
 Buka [katalog GitHub Pages](https://dedik-romahadi.github.io/display-repository/bkd/) untuk pencarian berdasarkan bidang, semester, jenis, atau nama dokumen. Metadata lengkap beserta URL sumber, jalur lokal, ukuran, dan SHA-256 tersedia di [manifest.json](manifest.json).
