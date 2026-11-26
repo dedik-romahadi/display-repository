@@ -2,7 +2,7 @@
 
 Arsip publikasi ilmiah, sertifikat, dan dokumen Beban Kerja Dosen (BKD), disusun sesuai konteks dan periode akademik.
 
-**52 publikasi** · **10 sertifikat** · **164 dokumen BKD**
+**52 publikasi** · **11 sertifikat** · **164 dokumen BKD**
 
 ## Daftar Isi
 
@@ -19,6 +19,7 @@ Arsip publikasi ilmiah, sertifikat, dan dokumen Beban Kerja Dosen (BKD), disusun
 - [Sertifikat](#sertifikat)
   - [HKI](#hki) (6)
   - [Reviewer Jurnal](#reviewer-jurnal) (2)
+  - [Penulis Jurnal](#penulis-jurnal) (1)
   - [Kompetensi](#kompetensi) (1)
   - [Kemampuan Bahasa](#kemampuan-bahasa) (1)
 - [Repository BKD](#repository-bkd) (164)
@@ -189,6 +190,11 @@ Metadata sumber, nama asli, ukuran, dan checksum SHA-256 tersedia di [`bkd/manif
    International Journal of Innovation in Mechanical Engineering and Advanced Materials · 10 Juli 2026
 2. **[Certificate of Reviewing — IJIMEAM, Article ID 38645](https://dedik-romahadi.github.io/display-repository/sertifikat/journal-reviewer/ijimeam-38645-certificate-of-reviewing.pdf)**  
    International Journal of Innovation in Mechanical Engineering and Advanced Materials · 5 Juni 2026
+
+### Penulis Jurnal
+
+1. **[Certificate of Authors — IJ-AI, Paper ID 29910](https://dedik-romahadi.github.io/display-repository/sertifikat/journal-author/ijai-29910-certificate-of-author.pdf)**  
+   IAES International Journal of Artificial Intelligence · No. 29910/IJAI/A/11/2026 · 25 November 2026
 
 ### Kompetensi
 
